@@ -106,9 +106,9 @@ npm run dev -- --host 0.0.0.0 --port 5173
 
 ## Integrantes del grupo
 
-- Nombre integrante 1
-- Nombre integrante 2
-- Nombre integrante 3
+- Cristian Camilo Alarcon Delgadillo   
+- Jonathan David Lancheros Bello
+- Brayan Arley Saenz Cortes
 
 ## Repositorio
 
